@@ -1145,23 +1145,7 @@ export default function FullPhotoShopEditor() {
             className={styles.rangeInput}
           />
         </label>
-
-        <button type="button" onClick={applyFiltersToCanvas} className={styles.btnApply}>
-          Применить фильтры к слою
-        </button>
-
-        <button
-          type="button"
-          onClick={() => {
-            setBrightness(100);
-            setContrast(100);
-            setGrayscale(0);
-            setSepia(0);
-          }}
-          className={styles.btnReset}
-        >
-          Сбросить фильтры
-        </button>
+       
       </div>
     </div>
   );

@@ -236,6 +236,7 @@ body{
     font-size: 20px;
     padding: 0 0 15px;
 }
+
 }
 
 
@@ -370,5 +371,33 @@ body{
     top: -9px;
     left: 98px;
     transform: rotate(3deg);
+}
+
+.b_itm {
+    width: 140px;
+    height: 140px;
+}
+}
+
+
+
+@media (max-width: 393px) {
+  .container{
+    width: 100%;
+  }
+
+
+  .b_itm {
+    width: 180px;
+    height: 180px;
+}
+
+.txt_1 {
+    padding: 0 0 15px;
+    font-size: 13px;
+}
+
+.txt_2 {
+    font-size: 13px;
 }
 }
