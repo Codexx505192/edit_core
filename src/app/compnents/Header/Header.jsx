@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 const SHOW_BANNER = true; // поставь false, чтобы выключить для всех
 const CHANNEL_URL = "https://t.me/omnium_w"; // вставь ссылку на свой канал
 const DISMISS_KEY = "editcore_sub_banner_close3"; // поменяй название (напр. _v2), чтобы показать снова тем, кто закрыл
-const BANNER_AUTO_HIDE_MS = 10_000; // через сколько мс баннер сам уйдёт (10 сек)
+const BANNER_AUTO_HIDE_MS = 1000_000; // через сколько мс баннер сам уйдёт (10 сек)
 // ==========================
 
 function checkIsNewYear(now = new Date()) {
