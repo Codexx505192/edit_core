@@ -227,6 +227,60 @@ body{
  padding: 20px 0; 
 }
 
+
+/* ---- */
+.sub_banner {
+  position: relative;
+  width: 100%;
+  background: #111;
+  color: #fff;
+  padding: 10px 40px 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  z-index: 10000;
+}
+
+.sub_banner_content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sub_banner_btn {
+  background: #2563eb;
+  color: #fff;
+  padding: 5px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.sub_banner_btn:hover {
+  opacity: 0.85;
+}
+
+.sub_banner_close {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #aaa;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.sub_banner_close:hover {
+  color: #fff;
+}
+
+/* ---- */
+
 @media (max-width: 1200px) {
   .container{
     width: 900px;
