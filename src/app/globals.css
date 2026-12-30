@@ -266,15 +266,18 @@ body{
   opacity: 0.85;
 }
 
+
 .sub_banner_close {
-  position: absolute;
-  right: 12px;
-  background: transparent;
-  border: none;
-  color: #e51e1e;
-  font-size: 30px;
-  cursor: pointer;
-  padding: 4px;
+    color: #e51e1e;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+    font-size: 30px;
+    position: absolute;
+    right: 593px;
+
+    transition: 0.7s ease;
 }
 
 .sub_banner_close:hover {
